@@ -224,7 +224,7 @@ with st.form("add_task_form"):
                 
                 # Auto-refresh after 2 seconds
                 time.sleep(2)
-                st.rerun()
+                # st.rerun()
                 
             except ValueError as e:
                 st.error(f"Invalid interval format: {e}")
